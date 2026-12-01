@@ -605,7 +605,7 @@ dependencies = [
 [[package]]
 name = "edom-agda"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-agda?branch=main#0dfe767f5d8bd78b23c67fdae04f63ef82e56b7b"
+source = "git+https://github.com/edom-editor/edom-agda?branch=main#b877c2d524f591d291b85374f371adff21dd4051"
 dependencies = [
  "edom-api",
  "edom-protocol",
@@ -615,7 +615,7 @@ dependencies = [
 [[package]]
 name = "edom-api"
 version = "0.35.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-core",
 ]
@@ -623,7 +623,7 @@ dependencies = [
 [[package]]
 name = "edom-bookmark"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-bookmark?branch=main#c6da87b2c7bf101a75c4d0817c92291d77e54ddf"
+source = "git+https://github.com/edom-editor/edom-bookmark?branch=main#72bdd7106309dde1f897269ba13e7d8fe6560f96"
 dependencies = [
  "aes-gcm",
  "base64",
@@ -638,7 +638,7 @@ dependencies = [
 [[package]]
 name = "edom-core"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-protocol",
  "edom-syntax",
@@ -657,7 +657,7 @@ dependencies = [
 [[package]]
 name = "edom-dired"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-dired?branch=main#ef1fa5962d3a2278b2195fdab7306bd832b385a6"
+source = "git+https://github.com/edom-editor/edom-dired?branch=main#45d33e0d2d7a4271b1b7e365a3e010afff27ce5d"
 dependencies = [
  "edom-api",
 ]
@@ -665,7 +665,7 @@ dependencies = [
 [[package]]
 name = "edom-dist"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-api",
  "edom-core",
@@ -702,7 +702,7 @@ dependencies = [
 [[package]]
 name = "edom-envrc"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-envrc?branch=main#3f61a39ba5a68fb090b035f4f1bc1b567df2634c"
+source = "git+https://github.com/edom-editor/edom-envrc?branch=main#0a88f036f1ab78ee6105455d3d659256e9f773a9"
 dependencies = [
  "edom-api",
  "miniz_oxide 0.8.9",
@@ -712,7 +712,7 @@ dependencies = [
 [[package]]
 name = "edom-example-config"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-core",
  "edom-dist",
@@ -721,7 +721,7 @@ dependencies = [
 [[package]]
 name = "edom-helia"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-helia?branch=main#18dc2dd15826cfe8d94312c25d8507aec65601ce"
+source = "git+https://github.com/edom-editor/edom-helia?branch=main#0cb1f9594086f583dc1d0e35d81b346f1b1034cd"
 dependencies = [
  "edom-api",
  "edom-lsp",
@@ -733,7 +733,7 @@ dependencies = [
 [[package]]
 name = "edom-integration"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-core",
  "edom-dist",
@@ -747,7 +747,7 @@ dependencies = [
 [[package]]
 name = "edom-jinx"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-jinx?branch=main#2cfd86216c77d1ad0b728f6e166411f43be026b3"
+source = "git+https://github.com/edom-editor/edom-jinx?branch=main#e878013e943697522142c7430f083e7b954565d7"
 dependencies = [
  "edom-api",
 ]
@@ -755,7 +755,7 @@ dependencies = [
 [[package]]
 name = "edom-lisp-host"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-api",
  "edom-core",
@@ -765,7 +765,7 @@ dependencies = [
 [[package]]
 name = "edom-lsp"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-lsp?branch=main#3da0dcc0d045a9b8716cbdec026b263ffe3e8a2e"
+source = "git+https://github.com/edom-editor/edom-lsp?branch=main#d9c6c7271f0b705aafb0b9d6fc1072b42247e728"
 dependencies = [
  "edom-api",
  "serde_json",
@@ -775,7 +775,7 @@ dependencies = [
 [[package]]
 name = "edom-magit"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-magit?branch=main#cbe5de3a5645e47ba5bada6c9d8b432b3a544d2b"
+source = "git+https://github.com/edom-editor/edom-magit?branch=main#1ed267f865cf8d39fb1ec03edbdcdaab4fd71a7c"
 dependencies = [
  "edom-api",
  "edom-protocol",
@@ -786,7 +786,7 @@ dependencies = [
 [[package]]
 name = "edom-majutsu"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-majutsu?branch=main#b07be78168a84eb35294beae6597bb08af910271"
+source = "git+https://github.com/edom-editor/edom-majutsu?branch=main#83b71f4129dc24f6895eb5f62e4d972bd5eed9cd"
 dependencies = [
  "edom-api",
  "edom-protocol",
@@ -797,7 +797,7 @@ dependencies = [
 [[package]]
 name = "edom-marginalia"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-marginalia?branch=main#3b92385a7ecfd955836ef3cee012f92f2e4c9dbc"
+source = "git+https://github.com/edom-editor/edom-marginalia?branch=main#b5f0fecc61fb952c8dde1392b23044c3921d499b"
 dependencies = [
  "edom-api",
 ]
@@ -805,12 +805,12 @@ dependencies = [
 [[package]]
 name = "edom-protocol"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 
 [[package]]
 name = "edom-remote-control"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-api",
 ]
@@ -818,7 +818,7 @@ dependencies = [
 [[package]]
 name = "edom-shell"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-dist",
  "edom-webview",
@@ -829,7 +829,7 @@ dependencies = [
 [[package]]
 name = "edom-style"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "app_units",
  "edom-core",
@@ -847,7 +847,7 @@ dependencies = [
 [[package]]
 name = "edom-syntax"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "codebook-tree-sitter-latex",
  "codebook-tree-sitter-typst",
@@ -880,7 +880,7 @@ dependencies = [
 [[package]]
 name = "edom-tally"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-api",
 ]
@@ -888,7 +888,7 @@ dependencies = [
 [[package]]
 name = "edom-terminal"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "rustix 1.1.6",
 ]
@@ -896,7 +896,7 @@ dependencies = [
 [[package]]
 name = "edom-test-support"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-core",
 ]
@@ -904,7 +904,7 @@ dependencies = [
 [[package]]
 name = "edom-vc"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-vc?branch=main#62fe096b41b56798d7da7bcb3d2ed1d141749abc"
+source = "git+https://github.com/edom-editor/edom-vc?branch=main#a61859deaffa7352503bd701da20cfeff771b23a"
 dependencies = [
  "edom-api",
  "edom-protocol",
@@ -914,7 +914,7 @@ dependencies = [
 [[package]]
 name = "edom-webview"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "block2 0.5.1",
  "edom-protocol",
@@ -930,7 +930,7 @@ dependencies = [
 [[package]]
 name = "edom-wgrep"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom-wgrep?branch=main#b01f39ce64101305e1455242ea63f8ffae22f819"
+source = "git+https://github.com/edom-editor/edom-wgrep?branch=main#c141112454b27af3982858480e5ceec37127b94c"
 dependencies = [
  "edom-api",
 ]
@@ -2334,7 +2334,7 @@ checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 [[package]]
 name = "petra"
 version = "0.1.0"
-source = "git+https://github.com/edom-editor/edom?branch=main#8f97c58102fcbfbba274015e1d3067f0a2d45ff2"
+source = "git+https://github.com/edom-editor/edom?branch=main#bd910ed3da6cd1c0c2afee89c71b6eedb4bb784e"
 dependencies = [
  "edom-core",
  "edom-lisp-host",

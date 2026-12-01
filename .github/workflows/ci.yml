@@ -1,0 +1,25 @@
+# The distribution's checks: edom's reusable workflow (edom's .github/workflows/package.yml,
+# its decision 0201) checks it out with edom's main beside it, builds it against that
+# checkout, and runs fmt, clippy and the tests in edom's dev shell, then builds the app's
+# binary, `edom`, in debug.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    # At edom's main, not pinned to a commit: this repository is checked against edom's
+    # main, so the workflow that does it follows main too.
+    uses: edom-editor/edom/.github/workflows/package.yml@main
+    with:
+      run: just fmt-check lint test && cargo build --bin edom
