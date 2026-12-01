@@ -1,0 +1,56 @@
+[package]
+name = "edom-distribution"
+description = "edom with its native packages: the distribution its app is built from"
+version = "0.1.0"
+edition = "2021"
+license = "0BSD"
+publish = false
+# One test binary for all of tests/ (tests/all.rs, edom decision 0153).
+autotests = false
+
+# The app: `edom` here, bundled as edom.app by edom's `just app` (scripts/make-app.sh).
+[[bin]]
+name = "edom"
+path = "src/main.rs"
+
+# Each crate by git URL, its main branch; Cargo.lock pins the commits. edom's `just app`
+# builds this crate with edom's own crates patched to its checkout (edom's scripts/dist.sh);
+# `[patch."https://github.com/edom-editor/edom-magit"] edom-magit = { path = "../edom-magit" }`
+# works on one package locally (edom's docs/design/package-model.md §8.2).
+[dependencies]
+edom-shell = { git = "https://github.com/edom-editor/edom", branch = "main" }
+edom-dist = { git = "https://github.com/edom-editor/edom", branch = "main" }
+edom-agda = { git = "https://github.com/edom-editor/edom-agda", branch = "main" }
+edom-bookmark = { git = "https://github.com/edom-editor/edom-bookmark", branch = "main" }
+edom-dired = { git = "https://github.com/edom-editor/edom-dired", branch = "main" }
+edom-envrc = { git = "https://github.com/edom-editor/edom-envrc", branch = "main" }
+edom-helia = { git = "https://github.com/edom-editor/edom-helia", branch = "main" }
+edom-jinx = { git = "https://github.com/edom-editor/edom-jinx", branch = "main" }
+edom-lsp = { git = "https://github.com/edom-editor/edom-lsp", branch = "main" }
+edom-magit = { git = "https://github.com/edom-editor/edom-magit", branch = "main" }
+edom-majutsu = { git = "https://github.com/edom-editor/edom-majutsu", branch = "main" }
+edom-marginalia = { git = "https://github.com/edom-editor/edom-marginalia", branch = "main" }
+edom-vc = { git = "https://github.com/edom-editor/edom-vc", branch = "main" }
+edom-wgrep = { git = "https://github.com/edom-editor/edom-wgrep", branch = "main" }
+
+[dev-dependencies]
+# Tests of the whole app: the core, the Lisp runtime and these packages together.
+edom-api = { git = "https://github.com/edom-editor/edom", branch = "main" }
+edom-core = { git = "https://github.com/edom-editor/edom", branch = "main" }
+edom-lisp-host = { git = "https://github.com/edom-editor/edom", branch = "main" }
+edom-integration = { git = "https://github.com/edom-editor/edom", branch = "main" }
+edom-example-config = { git = "https://github.com/edom-editor/edom", branch = "main" }
+edom-test-support = { git = "https://github.com/edom-editor/edom", branch = "main", features = ["editor"] }
+petra = { git = "https://github.com/edom-editor/edom", branch = "main" }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[[test]]
+name = "all"
+path = "tests/all.rs"
+
+[workspace]

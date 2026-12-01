@@ -1,0 +1,14 @@
+edom_dist::main!(
+    edom_vc,
+    edom_magit,
+    edom_majutsu,
+    edom_lsp,
+    edom_envrc,
+    edom_dired,
+    edom_jinx,
+    edom_bookmark,
+    edom_helia,
+    edom_agda,
+    edom_marginalia,
+    edom_wgrep
+);
