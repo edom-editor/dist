@@ -65,23 +65,12 @@ fn packages_come_after_those_they_need_and_name_them() {
 
 /// A package's directory: beside this one when its repository is checked out there (path
 /// dependencies), else where cargo put its git checkout, as `cargo metadata` says.
-fn package_dir(here: &std::path::Path, name: &str) -> std::path::PathBuf {
+pub(crate) fn package_dir(here: &std::path::Path, name: &str) -> std::path::PathBuf {
     let sibling = here.join("..").join(name);
     if sibling.join("Cargo.toml").is_file() {
         return sibling;
     }
-    let cargo = std::env::var_os("CARGO").unwrap_or_else(|| "cargo".into());
-    let out = std::process::Command::new(cargo)
-        .args(["metadata", "--format-version", "1", "--manifest-path"])
-        .arg(here.join("Cargo.toml"))
-        .output()
-        .expect("cargo metadata runs");
-    assert!(
-        out.status.success(),
-        "cargo metadata: {}",
-        String::from_utf8_lossy(&out.stderr)
-    );
-    let json = String::from_utf8(out.stdout).expect("cargo metadata is UTF-8");
+    let json = metadata(here);
     // A package object begins with its name and version (a dependency object with its name
     // and source); its manifest_path follows within it.
     let start = json
@@ -95,6 +84,25 @@ fn package_dir(here: &std::path::Path, name: &str) -> std::path::PathBuf {
         .parent()
         .expect("a manifest's directory")
         .to_path_buf()
+}
+
+/// `cargo metadata` of the distribution, read once for every package it is asked about.
+fn metadata(here: &std::path::Path) -> &'static str {
+    static METADATA: std::sync::OnceLock<String> = std::sync::OnceLock::new();
+    METADATA.get_or_init(|| {
+        let cargo = std::env::var_os("CARGO").unwrap_or_else(|| "cargo".into());
+        let out = std::process::Command::new(cargo)
+            .args(["metadata", "--format-version", "1", "--manifest-path"])
+            .arg(here.join("Cargo.toml"))
+            .output()
+            .expect("cargo metadata runs");
+        assert!(
+            out.status.success(),
+            "cargo metadata: {}",
+            String::from_utf8_lossy(&out.stderr)
+        );
+        String::from_utf8(out.stdout).expect("cargo metadata is UTF-8")
+    })
 }
 
 /// Every package is enabled in a new session but those off by default (decision 0128),

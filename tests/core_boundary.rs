@@ -14,7 +14,7 @@ fn no_crate_outside_the_packages_names_a_package() {
         .map(|p| {
             let name = (p.manifest)().name;
             let short = name.strip_prefix("edom-").unwrap_or(name);
-            (short, here.join("..").join(name).join("src"))
+            (short, crate::list::package_dir(&here, name).join("src"))
         })
         .collect();
     let found =
